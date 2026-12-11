@@ -3,148 +3,191 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daivin Njoroge | Business Analyst, Nairobi</title>
-  <meta name="description" content="Business analyst and statistician in Nairobi. Power BI, SQL, BPMN and requirements work, with case studies on churn, marketing KPIs and onboarding." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>Daivin | Business Analyst Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <a class="skip" href="#work">Skip to case studies</a>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Daivin<span>.BA</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">Value Proposition</a></li>
+        <li><a href="#projects">Case Studies</a></li>
+        <li><a href="#skills">Toolkit</a></li>
+        <li><a href="#contact" class="btn-nav">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-  <header class="top">
-    <div class="wrap bar">
-      <a class="logo" href="#">Daivin Njoroge</a>
-      <nav aria-label="Main">
-        <a href="#work">Case studies</a>
-        <a href="#path">Path</a>
-        <a href="#toolkit">Toolkit</a>
-        <a class="pill" href="#contact">Contact</a>
-      </nav>
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Business Analyst • Data Analytics & Process Strategy</span>
+        <h1>Bridging Business Strategy, Process Architecture, and Revenue Analytics.</h1>
+        <p class="lead">
+          Business Analyst with hands-on commercial experience in financial services sales and marketing. 
+          I translate complex stakeholder requirements and multi-channel data into scalable workflows, 
+          executive Power BI dashboards, and measurable business growth.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">Explore Case Studies</a>
+          <a href="Assets/Docs/Daivin_Njoroge_Resume.pdf" class="btn-secondary" target="_blank">Download Resume (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <h3>3+</h3>
+          <p>End-to-End BA & Analytics Case Studies</p>
+        </div>
+        <div class="metric-card">
+          <h3>SQL • BI</h3>
+          <p>Data Modeling, DAX & Interactive Dashboards</p>
+        </div>
+        <div class="metric-card">
+          <h3>BPMN</h3>
+          <p>Requirements Elicitation, BRDs & Process Flows</p>
+        </div>
+        <div class="metric-card">
+          <h3>FinServ</h3>
+          <p>Sales Funnel, CAC/LTV & Churn Domain Expertise</p>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero wrap">
-      <div class="intro">
-        <h1>I check whether the chart is telling the truth.</h1>
-        <p class="lead">
-          I'm Daivin, a business analyst and statistician in Nairobi. Three years inside a commercial bank taught me how
-          sales, service and data actually fit together. I turn that into requirements, SQL models and Power BI dashboards
-          that leaders can act on.
-        </p>
-        <div class="cta">
-          <a class="btn solid" href="#work">Read the case studies</a>
-          <a class="btn line" href="Assets/Docs/Daivin_Njoroge_Resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+  <!-- Value Proposition / About -->
+  <section id="about" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Executive Summary</h2>
+      <p class="section-subtitle">
+        Organizations don't just need more charts—they need Business Analysts who understand commercial unit economics 
+        and can align technical execution with core business objectives.
+      </p>
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <h4>1. Requirements & Process Modeling</h4>
+          <p>Translating ambiguous business problems into structured BRDs, user stories, acceptance criteria, and Lucidchart As-Is / To-Be BPMN workflows.</p>
+        </div>
+        <div class="pillar-card">
+          <h4>2. Commercial & Revenue Analytics</h4>
+          <p>Applying real-world financial sales and marketing domain knowledge to optimize acquisition funnels, customer retention, and channel ROI.</p>
+        </div>
+        <div class="pillar-card">
+          <h4>3. Decision-Ready BI Storytelling</h4>
+          <p>Building clean SQL data pipelines, Excel financial models, and interactive Power BI dashboards designed for executive and operational leaders.</p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <figure class="lab" aria-labelledby="lab-title">
-        <figcaption id="lab-title">
-          <strong>Try it: same data, different axis.</strong>
-          Drag the slider to move where the bars start.
-        </figcaption>
-        <svg id="chart" viewBox="0 0 420 240" role="img" aria-label="Bar chart of conversion rate by sales channel"></svg>
-        <label class="slider">
-          <span>Axis starts at <output id="axis-out">0.0%</output></span>
-          <input id="axis" type="range" min="0" max="3.5" step="0.1" value="0" />
-        </label>
-        <p id="verdict" class="verdict" aria-live="polite"></p>
-        <p class="note">Illustrative numbers I made up for this demo. They are not client data.</p>
-      </figure>
-    </section>
+  <!-- Portfolio Projects (3 Case Studies) -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Business Analysis Case Studies</h2>
+      <p class="section-subtitle">Each project includes business requirements, process diagrams, analytical models, and quantified recommendations.</p>
 
-    <section id="work" class="wrap block">
-      <h2>Case studies</h2>
-      <p class="sub">Each one starts with a business problem and ends with something a stakeholder could use. Filter by method:</p>
-      <div class="filters" role="group" aria-label="Filter case studies">
-        <button class="on" data-f="all">All</button>
-        <button data-f="powerbi">Power BI</button>
-        <button data-f="sql">SQL</button>
-        <button data-f="bpmn">BPMN and requirements</button>
+      <div class="projects-grid">
+        <!-- Project 1: 2024 Telecom Churn -->
+        <article class="project-card">
+          <div class="project-tag">Project 01 • Customer Retention & Churn</div>
+          <h3>Telecom Customer Churn & Retention Analysis</h3>
+          <p class="project-desc">
+            Diagnosed key drivers of subscriber attrition across contract tiers, billing methods, and service tenure to design targeted retention interventions.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>Business Problem:</strong> High early-tenure churn eroding recurring subscription revenue.</li>
+            <li><strong>BA & Data Approach:</strong> Cohort segmentation, churn rate modeling, and root-cause analysis using SQL, Excel, and BI visuals.</li>
+            <li><strong>Deliverables:</strong> Executive Case Study, SQL Queries, Segmentation Visuals & Retention Playbook.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>SQL</span><span>Excel</span><span>Churn Modeling</span><span>Root Cause Analysis</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Statwriter22/Telecom-churn-analysis" target="_blank" rel="noopener noreferrer">
+              View Repository
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2: Marketing Performance and KPI Analysis -->
+        <article class="project-card featured">
+          <div class="project-tag">Project 02 • Commercial & Growth Analytics</div>
+          <h3>Marketing Performance and KPI Analysis</h3>
+          <p class="project-desc">
+            End-to-end commercial analysis evaluating multi-channel customer acquisition (Paid Search, Social, Bancassurance, Brokers), CAC trends, and churn dynamics.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>Business Problem:</strong> Rising customer acquisition costs and uneven conversion across direct vs. partner sales channels.</li>
+            <li><strong>BA & Data Approach:</strong> Multi-page Power BI executive dashboard with custom DAX measures, seasonality indices, and funnel drop-off analysis.</li>
+            <li><strong>Deliverables:</strong> Live Interactive Power BI Report, Lucidchart Funnel Flows & Channel Allocation Brief.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>Power BI</span><span>DAX</span><span>SQL</span><span>Lucidchart</span><span>KPI Modeling</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/statwriter22/Marketing-Performance-KPI-Analysis" target="_blank" rel="noopener noreferrer" class="project-link">
+          View GitHub Repository →
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3: IBM BA Capstone -->
+        <article class="project-card">
+          <div class="project-tag">Project 03 • IBM BA Capstone (Coursera)</div>
+          <h3>Enterprise Workflow & Solution Requirements Blueprint</h3>
+          <p class="project-desc">
+            Comprehensive business analysis engagement spanning stakeholder elicitation, gap analysis, process redesign, and solution validation.
+          </p>
+          <ul class="project-highlights">
+            <li><strong>Business Problem:</strong> Operational bottlenecks and fragmented handoffs delaying customer onboarding and reporting.</li>
+            <li><strong>BA & Data Approach:</strong> Stakeholder matrix, As-Is vs. To-Be BPMN process mapping in Lucidchart, and structured BRD/User Stories.</li>
+            <li><strong>Deliverables:</strong> Formal BRD Package, BPMN Process Diagrams, Traceability Matrix & KPI Framework.</li>
+          </ul>
+          <div class="tech-tags">
+            <span>BRD / SRS</span><span>BPMN 2.0</span><span>Lucidchart</span><span>User Stories</span><span>Gap Analysis</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Statwriter22" target="_blank" class="link-btn">Repository Coming Soon →</a>
+          </div>
+        </article>
       </div>
+    </div>
+  </section>
 
-      <article class="work feature" data-tags="powerbi sql bpmn">
-        <h3>Marketing Performance and KPI Analysis</h3>
-        <p>Which acquisition channels earn their budget? I compared paid search, social, bancassurance and brokers on cost per customer, conversion and churn.</p>
-        <details>
-          <summary>See the problem, approach and deliverables</summary>
-          <dl>
-            <dt>Problem</dt><dd>Rising customer acquisition cost and uneven conversion between direct and partner channels.</dd>
-            <dt>Approach</dt><dd>A relational MySQL model with analytical views, data quality checks, then a multi-page Power BI dashboard with custom DAX measures, seasonality indices and funnel drop-off analysis.</dd>
-            <dt>Deliverables</dt><dd>Interactive Power BI report, Lucidchart funnel flows and a channel allocation brief.</dd>
-          </dl>
-        </details>
-        <p class="tools">Power BI, DAX, SQL, Lucidchart</p>
-        <a class="go" href="https://github.com/statwriter22/Marketing-Performance-KPI-Analysis" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-
-      <article class="work" data-tags="sql">
-        <h3>Telecom Customer Churn and Retention</h3>
-        <p>Why do subscribers leave early? I segmented customers by contract, billing and tenure to find who is at risk.</p>
-        <details>
-          <summary>See the problem, approach and deliverables</summary>
-          <dl>
-            <dt>Problem</dt><dd>High early-tenure churn eroding recurring subscription revenue.</dd>
-            <dt>Approach</dt><dd>Cohort segmentation, churn rate analysis and root-cause work using SQL, Excel and visuals.</dd>
-            <dt>Deliverables</dt><dd>Written case study, SQL queries, segmentation visuals and a retention playbook.</dd>
-          </dl>
-        </details>
-        <p class="tools">SQL, Excel, Churn analysis</p>
-        <a class="go" href="https://github.com/Statwriter22/Telecom-churn-analysis" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      </article>
-
-      <article class="work" data-tags="bpmn">
-        <h3>Enterprise Workflow and Requirements Blueprint</h3>
-        <p>My IBM Business Analyst capstone: fix a slow, fragmented onboarding and reporting process.</p>
-        <details>
-          <summary>See the problem, approach and deliverables</summary>
-          <dl>
-            <dt>Problem</dt><dd>Operational bottlenecks and fragmented handoffs delaying customer onboarding and reporting.</dd>
-            <dt>Approach</dt><dd>Stakeholder matrix, As-Is and To-Be BPMN maps in Lucidchart, plus a BRD and user stories.</dd>
-            <dt>Deliverables</dt><dd>BRD package, BPMN diagrams, traceability matrix and KPI framework.</dd>
-          </dl>
-        </details>
-        <p class="tools">BRD, BPMN 2.0, Lucidchart, User stories</p>
-        <span class="soon">Repository coming soon</span>
-      </article>
-    </section>
-
-    <section id="path" class="wrap block">
-      <h2>Path</h2>
-      <ol class="timeline">
-        <li><time>May 2026 to now</time><b>Customer Service Representative, KCB</b><span>KYC checks, ticket tracking and loan pipeline status across T24, BPM, ECRM and creditQuest.</span></li>
-        <li><time>Jul 2024 to May 2026</time><b>Direct Sales Representative, KCB</b><span>Market research, pipeline tracking against KPIs and needs assessment for retail and corporate clients.</span></li>
-        <li><time>Jan to Jun 2024</time><b>Data Entry Specialist, Craydel</b><span>Record quality checks and standardised formats for a student onboarding platform.</span></li>
-        <li><time>Oct to Dec 2021</time><b>Planning and Supply Chain attachment, KEMSA</b><span>Excel demand forecasting and stock-cover reporting.</span></li>
-        <li><time>2018 to 2022</time><b>BSc Statistics, JKUAT</b><span>The foundation for everything above.</span></li>
-      </ol>
-    </section>
-
-    <section id="toolkit" class="wrap block">
-      <h2>Toolkit</h2>
-      <dl class="kit">
-        <dt>Business analysis</dt><dd>Requirements elicitation, BRDs, user stories and acceptance criteria, gap analysis, stakeholder management</dd>
-        <dt>Process modelling</dt><dd>Lucidchart, BPMN 2.0, As-Is and To-Be mapping, funnel and journey design</dd>
-        <dt>Data and BI</dt><dd>Power BI (DAX, Power Query), SQL and MySQL (joins, views, aggregations, validation), Excel (PivotTables, XLOOKUP)</dd>
-      </dl>
-    </section>
-  </main>
-
-  <footer id="contact" class="foot">
-    <div class="wrap">
-      <h2>Hiring for a business or BI analyst?</h2>
-      <p>I'm open to business analyst, commercial analyst and BI analyst roles.</p>
-      <div class="cta">
-        <button class="btn solid" id="copy" data-email="daivinnganga88@gmail.com">Copy my email</button>
-        <a class="btn light" href="https://github.com/Statwriter22" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn light" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+  <!-- Core Toolkit -->
+  <section id="skills" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Business Analysis & Analytics Toolkit</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h4>Business Analysis & Strategy</h4>
+          <p>Requirements Elicitation, BRD & FRD Authoring, User Stories & Acceptance Criteria, Gap Analysis, Stakeholder Management, SWOT & Root Cause Analysis</p>
+        </div>
+        <div class="skill-box">
+          <h4>Process & Systems Modeling</h4>
+          <p>Lucidchart, BPMN 2.0 Process Flows, As-Is / To-Be Workflow Mapping, Customer Journey & Funnel Architecture, Data Dictionary Design</p>
+        </div>
+        <div class="skill-box">
+          <h4>Data Analytics & Visualization</h4>
+          <p>Microsoft Power BI (DAX, Power Query, Star Schema), SQL (Joins, CTEs, Window Functions), Advanced Excel (PivotTables, XLOOKUP, Financial Modeling)</p>
+        </div>
       </div>
-      <p class="fine">&copy; 2026 Daivin Njoroge. Hosted on GitHub Pages.</p>
+    </div>
+  </section>
+
+  <!-- Contact Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <h2>Ready to Drive Measurable Business Impact?</h2>
+      <p>Open to Business Analyst, Commercial Analyst, and BI Analyst opportunities.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Statwriter22" target="_blank" class="btn-primary">GitHub Profile</a>
+        <a href="https://www.linkedin.com" target="_blank" class="btn-secondary-light">LinkedIn Profile</a>
+      </div>
+      <p class="copyright">© 2026 Daivin (Statwriter22). Built & Hosted on GitHub Pages.</p>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
